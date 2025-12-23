@@ -8,6 +8,7 @@ namespace CICD_APP_CORE.Controllers
         private static readonly List<Todo> Todos = new List<Todo>();
         private static int id = 0;
 
+        // get all todos
         [HttpGet]
         public IActionResult Index()
         {
@@ -15,6 +16,8 @@ namespace CICD_APP_CORE.Controllers
             return View(Todos);
         }
 
+
+        // add todo 
         [HttpPost]
         public IActionResult Index(string title)
         {
