@@ -1,0 +1,17 @@
+﻿@model List<Todo>
+
+<h2>Todo App</h2>
+
+<form method="post">
+    <input type="text" name="title" placeholder="Enter todo" />
+    <button type="submit">Add</button>
+</form>
+
+<hr />
+
+<ul>
+    @foreach (var todo in Model)
+    {
+        <li>@todo.Title</li>
+    }
+</ul>
